@@ -3,50 +3,166 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Les bienfaits du sommeil</title>
+    <title>Nuit Douce · Les bienfaits du sommeil</title>
+    <meta name="description" content="Comprendre le sommeil, ses bienfaits et des conseils simples pour mieux dormir.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
-    <header>
-      <h1>Les bienfaits du sommeil</h1>
-      <nav>
-        <a href="index.html">Accueil</a>
-        <a href="conseils.html">Conseils</a>
-      </nav>
+    <div class="ciel" aria-hidden="true"></div>
+
+    <header class="entete">
+      <div class="conteneur entete-contenu">
+        <a href="index.html" class="logo"><span class="lune"></span>Nuit Douce</a>
+        <button class="menu-bouton" aria-label="Ouvrir le menu">☰</button>
+        <nav class="menu">
+          <a href="index.html" class="actif">Accueil</a>
+          <a href="#bienfaits">Bienfaits</a>
+          <a href="#calculateur">Calculateur</a>
+          <a href="conseils.html">Conseils</a>
+          <a href="conseils.html#faq" class="bouton bouton-petit">Questions</a>
+        </nav>
+      </div>
     </header>
 
     <main>
-      <h2>Pourquoi dormir est important ?</h2>
-      <p>Pendant la nuit, le corps se répare et le cerveau range nos souvenirs.</p>
+      <section class="hero">
+        <div class="conteneur hero-contenu">
+          <p class="surtitre apparait">Le guide du bon sommeil</p>
+          <h1 class="apparait">Dormez mieux,<br><em>vivez mieux.</em></h1>
+          <p class="hero-texte apparait">Chaque nuit, votre corps se répare et votre cerveau range vos souvenirs. Découvrez pourquoi le sommeil est votre meilleur allié, et comment en profiter pleinement.</p>
+          <div class="hero-boutons apparait">
+            <a href="#calculateur" class="bouton">Calculer mon heure de coucher</a>
+            <a href="#bienfaits" class="bouton bouton-contour">Découvrir les bienfaits</a>
+          </div>
+        </div>
+        <div class="defiler" aria-hidden="true"><span></span></div>
+      </section>
 
-      <h2>Les bienfaits</h2>
-      <div class="cartes">
-        <div class="carte">
-          <h3>Énergie</h3>
-          <p>Plus d'énergie dans la journée.</p>
+      <section class="chiffres">
+        <div class="conteneur grille-chiffres">
+          <div class="chiffre apparait"><strong data-compteur="8">0</strong><span>heures de sommeil conseillées pour un adulte</span></div>
+          <div class="chiffre apparait"><strong data-compteur="90">0</strong><span>minutes pour un cycle de sommeil complet</span></div>
+          <div class="chiffre apparait"><strong data-compteur="5">0</strong><span>cycles environ dans une bonne nuit</span></div>
+          <div class="chiffre apparait"><strong data-compteur="33">0</strong><span>pour cent de notre vie passée à dormir</span></div>
         </div>
-        <div class="carte">
-          <h3>Mémoire</h3>
-          <p>Une meilleure mémoire.</p>
+      </section>
+
+      <section class="section" id="bienfaits">
+        <div class="conteneur">
+          <div class="titre-section apparait">
+            <p class="surtitre">Les bienfaits</p>
+            <h2>Ce que le sommeil fait pour vous</h2>
+            <p>Bien dormir ne sert pas seulement à se reposer. C'est un vrai travail de fond pour tout le corps.</p>
+          </div>
+          <div class="cartes">
+            <article class="carte apparait">
+              <div class="icone">⚡</div>
+              <h3>Énergie</h3>
+              <p>Plus d'énergie et de concentration toute la journée, sans dépendre du café.</p>
+            </article>
+            <article class="carte apparait">
+              <div class="icone">🧠</div>
+              <h3>Mémoire</h3>
+              <p>La nuit, le cerveau trie et enregistre ce que vous avez appris dans la journée.</p>
+            </article>
+            <article class="carte apparait">
+              <div class="icone">😊</div>
+              <h3>Moral</h3>
+              <p>Un sommeil réparateur aide à garder une humeur stable et à mieux gérer le stress.</p>
+            </article>
+            <article class="carte apparait">
+              <div class="icone">🛡️</div>
+              <h3>Santé</h3>
+              <p>Un corps reposé se défend mieux contre les maladies et récupère plus vite.</p>
+            </article>
+          </div>
         </div>
-        <div class="carte">
-          <h3>Moral</h3>
-          <p>Un meilleur moral.</p>
+      </section>
+
+      <section class="section section-claire">
+        <div class="conteneur deux-colonnes">
+          <div class="apparait">
+            <p class="surtitre">Comment ça marche</p>
+            <h2>Une nuit, c'est plusieurs voyages</h2>
+            <p>Le sommeil se découpe en cycles d'environ 90 minutes. Se réveiller à la fin d'un cycle, c'est se lever en forme. Se réveiller au milieu, c'est la sensation d'être « dans le brouillard ».</p>
+            <a href="conseils.html" class="lien-fleche">Lire nos conseils →</a>
+          </div>
+          <ol class="etapes apparait">
+            <li><span>1</span><div><h3>Endormissement</h3><p>Le corps se détend, la respiration ralentit.</p></div></li>
+            <li><span>2</span><div><h3>Sommeil léger</h3><p>La température du corps baisse doucement.</p></div></li>
+            <li><span>3</span><div><h3>Sommeil profond</h3><p>Le moment où le corps se répare le plus.</p></div></li>
+            <li><span>4</span><div><h3>Sommeil paradoxal</h3><p>Le temps des rêves et du rangement des souvenirs.</p></div></li>
+          </ol>
         </div>
-        <div class="carte">
-          <h3>Santé</h3>
-          <p>Un corps plus résistant aux maladies.</p>
+      </section>
+
+      <section class="section" id="calculateur">
+        <div class="conteneur">
+          <div class="calculateur apparait">
+            <div>
+              <p class="surtitre">Outil gratuit</p>
+              <h2>À quelle heure me coucher ?</h2>
+              <p>Indiquez votre heure de réveil : nous calculons l'heure idéale pour dormir 9 heures.</p>
+            </div>
+            <div class="formulaire">
+              <label for="reveil">Heure du réveil</label>
+              <div class="ligne-formulaire">
+                <input type="time" id="reveil">
+                <button id="calculer" class="bouton">Calculer</button>
+              </div>
+              <p id="resultat" aria-live="polite"></p>
+            </div>
+          </div>
         </div>
-      </div>
-      <h2>À quelle heure me coucher ?</h2>
-<label for="reveil">Heure du réveil :</label>
-<input type="time" id="reveil">
-<button id="calculer">Calculer</button>
-<p id="resultat"></p>
+      </section>
+
+      <section class="section">
+        <div class="conteneur">
+          <div class="titre-section apparait">
+            <p class="surtitre">Témoignages</p>
+            <h2>Ils ont retrouvé le sommeil</h2>
+          </div>
+          <div class="temoignages">
+            <figure class="temoignage apparait">
+              <blockquote>« J'ai arrêté les écrans le soir pendant deux semaines. Je m'endors deux fois plus vite. »</blockquote>
+              <figcaption><span class="avatar">L</span>Léa, 27 ans</figcaption>
+            </figure>
+            <figure class="temoignage apparait">
+              <blockquote>« Le calculateur m'a aidé à trouver mon rythme. Fini les réveils difficiles. »</blockquote>
+              <figcaption><span class="avatar">M</span>Marc, 41 ans</figcaption>
+            </figure>
+            <figure class="temoignage apparait">
+              <blockquote>« Des conseils simples, faciles à suivre, et des nuits enfin réparatrices. »</blockquote>
+              <figcaption><span class="avatar">S</span>Sofia, 34 ans</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="conteneur">
+          <div class="appel apparait">
+            <h2>Prêt à mieux dormir dès ce soir ?</h2>
+            <p>Quatre habitudes simples suffisent pour commencer.</p>
+            <a href="conseils.html" class="bouton bouton-clair">Voir les conseils</a>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <footer>
-      <p>Site créé par Dominik</p>
+    <footer class="pied">
+      <div class="conteneur pied-contenu">
+        <a href="index.html" class="logo"><span class="lune"></span>Nuit Douce</a>
+        <nav>
+          <a href="index.html">Accueil</a>
+          <a href="conseils.html">Conseils</a>
+          <a href="conseils.html#faq">Questions</a>
+        </nav>
+        <p>Site créé par Dominik · 2026</p>
+      </div>
     </footer>
     <script src="script.js"></script>
   </body>
