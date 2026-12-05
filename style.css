@@ -37,3 +37,21 @@ footer {
   font-size: 14px;
   color: #aaaaaa;
 }
+
+.cartes {
+  display: flex;
+  gap: 20px;
+}
+
+.carte {
+  background-color: #1c2b5a;
+  padding: 20px;
+  border-radius: 12px;
+  flex: 1;
+}
+
+@media (max-width: 600px) {
+  .cartes {
+    flex-direction: column;
+  }
+}
