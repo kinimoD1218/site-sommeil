@@ -3,30 +3,131 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Les bienfaits du sommeil</title>
+    <title>Conseils · Nuit Douce</title>
+    <meta name="description" content="Des conseils simples pour mieux dormir chaque nuit.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
-    <header>
-      <h1>Les bienfaits du sommeil</h1>
-      <nav>
-        <a href="index.html">Accueil</a>
-        <a href="conseils.html">Conseils</a>
-      </nav>
+    <div class="ciel" aria-hidden="true"></div>
+
+    <header class="entete">
+      <div class="conteneur entete-contenu">
+        <a href="index.html" class="logo"><span class="lune"></span>Nuit Douce</a>
+        <button class="menu-bouton" aria-label="Ouvrir le menu">☰</button>
+        <nav class="menu">
+          <a href="index.html">Accueil</a>
+          <a href="index.html#bienfaits">Bienfaits</a>
+          <a href="index.html#calculateur">Calculateur</a>
+          <a href="conseils.html" class="actif">Conseils</a>
+          <a href="#faq" class="bouton bouton-petit">Questions</a>
+        </nav>
+      </div>
     </header>
 
     <main>
-      <h2>Conseils pour bien dormir</h2>
-<ul>
-  <li>Se coucher à heure fixe</li>
-  <li>Éviter les écrans avant de dormir</li>
-  <li>Dormir dans une chambre fraîche</li>
-  <li>Éviter le café après 16 h</li>
-</ul>
+      <section class="hero hero-petit">
+        <div class="conteneur hero-contenu">
+          <p class="surtitre apparait">Conseils</p>
+          <h1 class="apparait">Bien dormir,<br><em>ça s'apprend.</em></h1>
+          <p class="hero-texte apparait">Pas besoin de tout changer. Quelques habitudes simples suffisent pour transformer vos nuits.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="conteneur">
+          <div class="cartes cartes-conseils">
+            <article class="carte apparait">
+              <span class="numero">01</span>
+              <h3>Se coucher à heure fixe</h3>
+              <p>Même le week-end. Votre horloge interne adore la régularité.</p>
+            </article>
+            <article class="carte apparait">
+              <span class="numero">02</span>
+              <h3>Éviter les écrans</h3>
+              <p>Posez le téléphone une heure avant de dormir : sa lumière retarde l'endormissement.</p>
+            </article>
+            <article class="carte apparait">
+              <span class="numero">03</span>
+              <h3>Une chambre fraîche</h3>
+              <p>Autour de 18 °C, dans le noir et le calme : l'idéal pour un sommeil profond.</p>
+            </article>
+            <article class="carte apparait">
+              <span class="numero">04</span>
+              <h3>Pas de café après 16 h</h3>
+              <p>La caféine reste active plusieurs heures dans le corps, bien après la dernière tasse.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-claire">
+        <div class="conteneur deux-colonnes">
+          <div class="apparait">
+            <p class="surtitre">Routine du soir</p>
+            <h2>Une soirée idéale, heure par heure</h2>
+            <p>Un exemple de routine pour un réveil à 7 h. Adaptez-la à votre rythme.</p>
+          </div>
+          <ol class="etapes apparait">
+            <li><span>19h</span><div><h3>Dîner léger</h3><p>Un repas simple, pas trop tard.</p></div></li>
+            <li><span>21h</span><div><h3>Écrans éteints</h3><p>Lecture, musique douce ou discussion.</p></div></li>
+            <li><span>21h30</span><div><h3>Moment calme</h3><p>Douche tiède, respiration lente.</p></div></li>
+            <li><span>22h</span><div><h3>Au lit</h3><p>Lumière éteinte, chambre fraîche.</p></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="conteneur conteneur-etroit">
+          <div class="titre-section apparait">
+            <p class="surtitre">Questions fréquentes</p>
+            <h2>Vous vous demandez peut-être…</h2>
+          </div>
+          <div class="faq apparait">
+            <details>
+              <summary>Combien d'heures faut-il dormir ?</summary>
+              <p>Entre 7 et 9 heures pour un adulte. Les adolescents ont besoin d'un peu plus, autour de 9 heures.</p>
+            </details>
+            <details>
+              <summary>La sieste, c'est bien ou pas ?</summary>
+              <p>Oui, si elle est courte : 20 minutes en début d'après-midi suffisent pour recharger les batteries sans gêner la nuit.</p>
+            </details>
+            <details>
+              <summary>Que faire si je n'arrive pas à m'endormir ?</summary>
+              <p>Au bout de 20 minutes, levez-vous et faites une activité calme dans la pénombre, puis retournez au lit quand le sommeil revient.</p>
+            </details>
+            <details>
+              <summary>Rattraper le sommeil le week-end, ça marche ?</summary>
+              <p>Un peu, mais cela dérègle l'horloge interne. Mieux vaut des horaires réguliers toute la semaine.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="conteneur">
+          <div class="appel apparait">
+            <h2>Trouvez votre heure de coucher idéale</h2>
+            <p>Notre calculateur vous donne la réponse en un clic.</p>
+            <a href="index.html#calculateur" class="bouton bouton-clair">Ouvrir le calculateur</a>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <footer>
-      <p>Site créé par Dominik</p>
+    <footer class="pied">
+      <div class="conteneur pied-contenu">
+        <a href="index.html" class="logo"><span class="lune"></span>Nuit Douce</a>
+        <nav>
+          <a href="index.html">Accueil</a>
+          <a href="conseils.html">Conseils</a>
+          <a href="#faq">Questions</a>
+        </nav>
+        <p>Site créé par Dominik · 2026</p>
+      </div>
     </footer>
+    <script src="script.js"></script>
   </body>
 </html>
